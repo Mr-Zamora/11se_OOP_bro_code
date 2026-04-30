@@ -49,14 +49,17 @@ Once your repository is set up, use these steps for future changes:
 ```bash
 # 1. Check what changed
 git status
+# Shows which files have been modified or added
 
 # 2. Add modified files
-git add oop1.py
-# Or add all changes: git add .
+git add .
+# Stages all changes for commit (use specific filenames to add only certain files)
 
 # 3. Commit with a message
 git commit -m "Describe your changes here"
+# Saves the staged changes with a descriptive message
 
 # 4. Push to GitHub
 git push
+# Uploads your commits to the remote repository
 ```
